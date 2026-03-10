@@ -1,0 +1,433 @@
+15:39:51 [INFO] main: BTD6 Voice Commander starting up...
+15:39:51 [INFO] orchestrator: Starting BTD6 Voice Commander...
+18:30:01 [INFO] main: BTD6 Voice Commander starting up...
+18:30:02 [INFO] orchestrator: Starting BTD6 Voice Commander...
+18:30:02 [INFO] voice_engine: Loading faster-whisper model 'base.en' (cpu / int8)...
+18:30:06 [INFO] voice_engine: Whisper model loaded.
+18:30:06 [INFO] voice_engine: VoiceEngine started.
+18:30:06 [INFO] orchestrator: Voice engine started. Listening for commands.
+18:30:06 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:07 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:07 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:08 [INFO] voice_engine: Microphone open. Listening...
+18:30:08 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:08 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:09 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:09 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:10 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:10 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:11 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:11 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:12 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:12 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:13 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:13 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:14 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:14 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:15 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:15 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:16 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:16 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:17 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:17 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:18 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:18 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:19 [WARNING] window_detector: Could not detect BTD6 window; using manual fallback WindowRect(x=0, y=0, w=1280, h=720)
+18:30:23 [INFO] faster_whisper: Processing audio with duration 00:00.700
+18:30:27 [INFO] faster_whisper: Processing audio with duration 00:00.800
+18:30:28 [INFO] voice_engine: Transcript: 'hello?'
+18:30:28 [INFO] orchestrator: Transcript: 'hello?'
+18:30:28 [WARNING] command_interpreter: No match for transcript: 'hello?'
+18:30:41 [INFO] faster_whisper: Processing audio with duration 00:00.800
+18:30:42 [INFO] voice_engine: Transcript: 'start.'
+18:30:42 [INFO] orchestrator: Transcript: 'start.'
+18:30:59 [INFO] faster_whisper: Processing audio with duration 00:00.700
+18:31:00 [INFO] voice_engine: Transcript: 'start.'
+18:31:00 [INFO] orchestrator: Transcript: 'start.'
+18:31:29 [INFO] faster_whisper: Processing audio with duration 00:00.900
+18:31:29 [INFO] voice_engine: Transcript: 'hero.'
+18:31:29 [INFO] orchestrator: Transcript: 'hero.'
+18:31:29 [INFO] state_machine: State: IDLE → PLACING
+18:31:32 [INFO] faster_whisper: Processing audio with duration 00:00.700
+18:31:32 [INFO] voice_engine: Transcript: 'up.'
+18:31:32 [INFO] orchestrator: Transcript: 'up.'
+18:31:34 [INFO] faster_whisper: Processing audio with duration 00:00.700
+18:31:34 [INFO] voice_engine: Transcript: 'up.'
+18:31:34 [INFO] orchestrator: Transcript: 'up.'
+18:31:36 [INFO] faster_whisper: Processing audio with duration 00:00.800
+18:31:37 [INFO] voice_engine: Transcript: 'place.'
+18:31:37 [INFO] orchestrator: Transcript: 'place.'
+18:31:37 [INFO] tower_memory: Recorded hero #1 at (379, 258)
+18:31:37 [INFO] state_machine: State: PLACING → SELECTED
+18:31:41 [INFO] faster_whisper: Processing audio with duration 00:00.800
+18:31:41 [INFO] voice_engine: Transcript: 'place.'
+18:31:41 [INFO] orchestrator: Transcript: 'place.'
+18:31:43 [INFO] faster_whisper: Processing audio with duration 00:00.900
+18:31:44 [INFO] voice_engine: Transcript: 'good job.'
+18:31:44 [INFO] orchestrator: Transcript: 'good job.'
+18:31:48 [INFO] faster_whisper: Processing audio with duration 00:00.900
+18:31:49 [INFO] voice_engine: Transcript: 'drop.'
+18:31:49 [INFO] orchestrator: Transcript: 'drop.'
+18:32:04 [INFO] faster_whisper: Processing audio with duration 00:00.900
+18:32:05 [INFO] voice_engine: Transcript: 'here we go.'
+18:32:05 [INFO] orchestrator: Transcript: 'here we go.'
+18:32:10 [INFO] faster_whisper: Processing audio with duration 00:00.800
+18:32:12 [INFO] voice_engine: Transcript: 'euro.'
+18:32:12 [INFO] orchestrator: Transcript: 'euro.'
+18:32:16 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:32:17 [INFO] faster_whisper: Processing audio with duration 00:00.700
+18:32:18 [INFO] voice_engine: Transcript: 'oh.'
+18:32:18 [INFO] orchestrator: Transcript: 'oh.'
+18:32:18 [WARNING] command_interpreter: No match for transcript: 'oh.'
+18:32:22 [INFO] faster_whisper: Processing audio with duration 00:01.300
+18:32:23 [INFO] voice_engine: Transcript: 'dark monkey.'
+18:32:23 [INFO] orchestrator: Transcript: 'dark monkey.'
+18:32:29 [INFO] faster_whisper: Processing audio with duration 00:00.800
+18:32:30 [INFO] voice_engine: Transcript: '0.  8  7  7  8  7  8  8  7  8  9  8  8  8  8  8  8  8  8  8  8  8  8  8  8  8  9'
+18:32:30 [INFO] orchestrator: Transcript: '0.  8  7  7  8  7  8  8  7  8  9  8  8  8  8  8  8  8  8  8  8  8  8  8  8  8  9'
+18:32:30 [WARNING] command_interpreter: No match for transcript: '0.  8  7  7  8  7  8  8  7  8  9  8  8  8  8  8  8  8  8  8  8  8  8  8  8  8  9'
+18:32:36 [INFO] faster_whisper: Processing audio with duration 00:01.200
+18:32:36 [INFO] voice_engine: Transcript: 'dart monkey.'
+18:32:36 [INFO] orchestrator: Transcript: 'dart monkey.'
+18:32:43 [INFO] faster_whisper: Processing audio with duration 00:01.100
+18:32:46 [INFO] faster_whisper: Processing audio with duration 00:01.300
+18:32:49 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:32:51 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:32:53 [INFO] voice_engine: Transcript: '.  .  .  .  .  .  .'
+18:32:53 [INFO] orchestrator: Transcript: '.  .  .  .  .  .  .'
+18:32:53 [WARNING] command_interpreter: No match for transcript: '.  .  .  .  .  .  .'
+18:32:54 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:32:54 [INFO] voice_engine: Transcript: 'you'
+18:32:54 [INFO] orchestrator: Transcript: 'you'
+18:32:54 [WARNING] command_interpreter: No match for transcript: 'you'
+18:36:21 [INFO] main: BTD6 Voice Commander starting up...
+18:36:21 [INFO] orchestrator: Starting BTD6 Voice Commander...
+18:36:21 [INFO] voice_engine: Loading faster-whisper model 'base.en' (cpu / int8)...
+18:36:21 [INFO] voice_engine: Whisper model loaded.
+18:36:21 [INFO] voice_engine: VoiceEngine started.
+18:36:21 [INFO] orchestrator: Voice engine started. Listening for commands.
+18:36:22 [INFO] voice_engine: Microphone open. Listening...
+18:42:07 [INFO] main: BTD6 Voice Commander starting up...
+18:42:07 [INFO] orchestrator: Starting BTD6 Voice Commander...
+18:42:07 [INFO] voice_engine: Loading faster-whisper model 'base.en' (cpu / int8)...
+18:42:07 [INFO] voice_engine: Whisper model loaded.
+18:42:07 [INFO] voice_engine: VoiceEngine started.
+18:42:07 [INFO] orchestrator: Voice engine started. Listening for commands.
+18:42:08 [INFO] voice_engine: Microphone open. Listening...
+18:42:18 [INFO] faster_whisper: Processing audio with duration 00:01.400
+18:42:19 [INFO] voice_engine: Transcript: 'navigate menu.'
+18:42:19 [INFO] orchestrator: Transcript: 'navigate menu.'
+18:42:19 [INFO] state_machine: State: IDLE → MENU
+18:42:20 [INFO] screen_reader: scan_clickable_items: found 15 items
+18:42:20 [INFO] orchestrator: Menu mode: 15 items found: ['menu mode — scanning...', 'menu', 'mode', '—', 'scanning...', '"wi sins', '"wi', 'sins', 'tas,', 'a ic', 'a', 'ic', '>', 'bs,', 'de']
+18:42:50 [INFO] main: BTD6 Voice Commander starting up...
+18:42:50 [INFO] orchestrator: Starting BTD6 Voice Commander...
+18:42:50 [INFO] voice_engine: Loading faster-whisper model 'base.en' (cpu / int8)...
+18:42:51 [INFO] voice_engine: Whisper model loaded.
+18:42:51 [INFO] voice_engine: VoiceEngine started.
+18:42:51 [INFO] orchestrator: Voice engine started. Listening for commands.
+18:42:51 [INFO] voice_engine: Microphone open. Listening...
+18:42:56 [INFO] faster_whisper: Processing audio with duration 00:01.500
+18:42:57 [INFO] voice_engine: Transcript: 'navigate menu.'
+18:42:57 [INFO] orchestrator: Transcript: 'navigate menu.'
+18:42:57 [INFO] state_machine: State: IDLE → MENU
+18:42:58 [INFO] screen_reader: scan_clickable_items: found 58 items
+18:42:58 [INFO] orchestrator: Menu mode: 58 items found: ['frienps', 'part', 'fl arad', 'fl', 'arad', 'sunset;', '[k¢', 'we ne ts. po', 'we', 'ne', 'ts.', 'po', '2', 'ist @', 'ist', '@', 'qa', '® 2', '®', 'y ne!', 'y', 'ne!', '8', 'as', 'ca', 'lastr', 'or', 'ba', 'es', 'hy', 'ea', '4 (3', '4', '(3', 'a', 'an', 'at', 'no). a8', 'no).', 'a8', '>=', '&®', '—', '=', 'oe', '(one,', 'ia)', 'ey', 'se', 's coy 2', 's', 'coy', 'cm,', 'becinner', 'iintermmediate', 'advanced', 'expert,', 'community']
+18:43:29 [INFO] faster_whisper: Processing audio with duration 00:01.300
+18:43:29 [INFO] voice_engine: Transcript: 'navigate menu.'
+18:43:29 [INFO] orchestrator: Transcript: 'navigate menu.'
+18:43:37 [INFO] faster_whisper: Processing audio with duration 00:01.300
+18:43:38 [INFO] voice_engine: Transcript: 'navigate menu.'
+18:43:38 [INFO] orchestrator: Transcript: 'navigate menu.'
+18:43:44 [INFO] faster_whisper: Processing audio with duration 00:01.000
+18:43:44 [INFO] voice_engine: Transcript: 'easy.'
+18:43:44 [INFO] orchestrator: Transcript: 'easy.'
+18:43:45 [INFO] screen_reader: Found 'Easy' at screen (1081, 513)
+18:43:45 [INFO] menu_navigator: Clicked 'Easy' at screen (1081, 513) (difficulty 'easy')
+18:43:49 [INFO] faster_whisper: Processing audio with duration 00:00.900
+18:43:49 [INFO] voice_engine: Transcript: 'easy.'
+18:43:49 [INFO] orchestrator: Transcript: 'easy.'
+18:43:50 [INFO] screen_reader: Found 'Easy' at screen (559, 474)
+18:43:50 [INFO] menu_navigator: Clicked 'Easy' at screen (559, 474) (difficulty 'easy')
+18:43:54 [INFO] faster_whisper: Processing audio with duration 00:00.800
+18:43:56 [INFO] voice_engine: Transcript: 'hard.'
+18:43:56 [INFO] orchestrator: Transcript: 'hard.'
+18:43:57 [INFO] screen_reader: Found 'Hard' at screen (953, 471)
+18:43:57 [INFO] menu_navigator: Clicked 'Hard' at screen (953, 471) (difficulty 'hard')
+18:44:03 [INFO] faster_whisper: Processing audio with duration 00:01.900
+18:53:14 [INFO] main: BTD6 Voice Commander starting up...
+18:53:14 [INFO] orchestrator: Starting BTD6 Voice Commander...
+18:53:14 [INFO] voice_engine: Loading faster-whisper model 'base.en' (cpu / int8)...
+18:53:14 [INFO] voice_engine: Whisper model loaded.
+18:53:14 [INFO] voice_engine: VoiceEngine started.
+18:53:14 [INFO] orchestrator: Voice engine started. Listening for commands.
+18:53:14 [INFO] voice_engine: Microphone open. Listening...
+18:53:19 [INFO] faster_whisper: Processing audio with duration 00:01.400
+18:53:20 [INFO] voice_engine: Transcript: 'navigate menu.'
+18:53:20 [INFO] orchestrator: Transcript: 'navigate menu.'
+18:53:20 [INFO] state_machine: State: IDLE → MENU
+18:53:21 [INFO] screen_reader: scan_clickable_items: found 66 items
+18:53:21 [INFO] orchestrator: Menu mode: 66 items found: ['scanning screen...', 'scanning', 'screen...', "[ menu nav mode -— say ‘exit menu' to stop ]", '[', 'menu', 'nav', 'mode', '-—', 'say', '‘exit', "menu'", 'to', 'stop', ']', 'frienps', 'pa', 'rt,', '{parade', 'sunsctigulch', 'gy', 'we', 'a', 'xt', 'y new', 'y', 'new', 'ga', '1 oa', '1', 'oa', 've', 'ca', 'east', 'castlejrevengce', 'ancient-portal', 'a*', '4 jn.', '4', 'jn.', '-', 'ns', 'ar', 'salad', 'ea, |', 'ea,', '|', 'a eh', 'eh', '=', '(seq', 'ss', 'qo', 's', 'of', 'i', '7', 'ke', 'change hero', 'change', 'hero', 'becinnerr', 'intermediate)', '‘advanced', 'expert', 'community']
+18:53:26 [INFO] faster_whisper: Processing audio with duration 00:01.500
+18:53:26 [INFO] voice_engine: Transcript: 'castle revenge.'
+18:53:26 [INFO] orchestrator: Transcript: 'castle revenge.'
+18:53:26 [INFO] orchestrator: Menu OCR click: 'castle revenge.' → 'castlejrevengce' at (1007, 433)
+18:53:29 [INFO] faster_whisper: Processing audio with duration 00:00.700
+18:53:29 [INFO] voice_engine: Transcript: 'select.'
+18:53:29 [INFO] orchestrator: Transcript: 'select.'
+18:53:29 [INFO] orchestrator: Menu OCR click: 'select.' → 'expert' at (981, 788)
+18:53:35 [INFO] faster_whisper: Processing audio with duration 00:00.900
+18:53:36 [INFO] voice_engine: Transcript: 'advanced.'
+18:53:36 [INFO] orchestrator: Transcript: 'advanced.'
+18:53:36 [WARNING] command_interpreter: No match for transcript: 'advanced.'
+18:53:36 [INFO] orchestrator: Menu OCR click: 'advanced.' → '‘advanced' at (829, 789)
+18:53:38 [INFO] faster_whisper: Processing audio with duration 00:00.700
+18:53:38 [INFO] voice_engine: Transcript: 'back.'
+18:53:38 [INFO] orchestrator: Transcript: 'back.'
+18:53:41 [INFO] faster_whisper: Processing audio with duration 00:00.900
+18:53:43 [INFO] voice_engine: Transcript: 'friends.'
+18:53:43 [INFO] orchestrator: Transcript: 'friends.'
+18:53:43 [WARNING] command_interpreter: No match for transcript: 'friends.'
+18:53:43 [INFO] orchestrator: Menu OCR click: 'friends.' → 'frienps' at (1225, 232)
+18:53:46 [INFO] faster_whisper: Processing audio with duration 00:00.900
+18:53:47 [INFO] voice_engine: Transcript: 'back.'
+18:53:47 [INFO] orchestrator: Transcript: 'back.'
+18:53:49 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:53:55 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:53:59 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:54:12 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:54:13 [INFO] faster_whisper: Processing audio with duration 00:01.000
+18:54:14 [INFO] voice_engine: Transcript: 'scan.'
+18:54:14 [INFO] orchestrator: Transcript: 'scan.'
+18:54:15 [INFO] screen_reader: scan_clickable_items: found 70 items
+18:54:15 [INFO] orchestrator: Rescan: 70 items — ['bloonstd6', '2) hd @', '2)', 'hd', '@', 've', 'ie', 'tes', 'eman9607', '7', 'ae', 'ce', 'x', 'ki"', 'od)', '4.', '2 xx', '2', 'xx', 'he', '|', '@)', 'ay', 'arn', 'sy re ue', 'sy', 're', 'ue', 'iy a', 'iy', 'a', 'ox', 'tl', 'at', '=|', 'est', '«4', '3300)', 'a |', '<i', 'lonel', 'i', '6', 'vss 4', 'vss', '4', 'av', 'awa', 'so >"', 'so', '>"', 'way', 'new', 'ke', 'ore', 'is', '“a', ')', '=', '<a)', 'playz,', 'monkeys', 'heroes', 'legends', 'eay/', 'gm ih', 'gm', 'ih', 'cial', 'knowledge;']
+18:54:17 [INFO] faster_whisper: Processing audio with duration 00:00.800
+18:54:19 [INFO] voice_engine: Transcript: 'play.'
+18:54:19 [INFO] orchestrator: Transcript: 'play.'
+18:54:19 [WARNING] command_interpreter: No match for transcript: 'play.'
+18:54:19 [INFO] orchestrator: Menu OCR click: 'play.' → 'playz,' at (896, 764)
+18:54:30 [INFO] faster_whisper: Processing audio with duration 00:01.100
+18:54:30 [INFO] voice_engine: Transcript: 'monkeys'
+18:54:30 [INFO] orchestrator: Transcript: 'monkeys'
+18:54:30 [INFO] orchestrator: Menu OCR click: 'monkeys' → 'monkeys' at (379, 789)
+18:54:33 [INFO] faster_whisper: Processing audio with duration 00:01.100
+18:54:33 [INFO] voice_engine: Transcript: 'ice monkey.'
+18:54:33 [INFO] orchestrator: Transcript: 'ice monkey.'
+18:54:33 [INFO] orchestrator: Menu OCR click: 'ice monkey.' → 'monkeys' at (379, 789)
+18:54:39 [INFO] faster_whisper: Processing audio with duration 00:01.100
+18:54:40 [INFO] voice_engine: Transcript: 'dark monkey.'
+18:54:40 [INFO] orchestrator: Transcript: 'dark monkey.'
+18:54:40 [INFO] orchestrator: Menu OCR click: 'dark monkey.' → 'monkeys' at (379, 789)
+18:54:47 [INFO] faster_whisper: Processing audio with duration 00:01.500
+18:54:47 [INFO] voice_engine: Transcript: 'menu navigation.'
+18:54:47 [INFO] orchestrator: Transcript: 'menu navigation.'
+18:54:55 [INFO] faster_whisper: Processing audio with duration 00:01.000
+18:55:04 [INFO] faster_whisper: Processing audio with duration 00:00.700
+18:55:06 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:55:14 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:55:20 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:55:22 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:55:26 [INFO] voice_engine: Transcript: '.  .  .  .  .  .  .'
+18:55:26 [INFO] orchestrator: Transcript: '.  .  .  .  .  .  .'
+18:55:26 [WARNING] command_interpreter: No match for transcript: '.  .  .  .  .  .  .'
+18:55:26 [INFO] orchestrator: Menu OCR click: '.  .  .  .  .  .  .' → '4.' at (950, 299)
+18:55:29 [INFO] faster_whisper: Processing audio with duration 00:01.100
+18:55:36 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:55:51 [INFO] faster_whisper: Processing audio with duration 00:03.100
+18:55:54 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:55:55 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:56:01 [INFO] voice_engine: Transcript: 'hello?  hi.  hello.  hi.  hi.  hi.  hi.'
+18:56:01 [INFO] orchestrator: Transcript: 'hello?  hi.  hello.  hi.  hi.  hi.  hi.'
+18:56:01 [WARNING] command_interpreter: No match for transcript: 'hello?  hi.  hello.  hi.  hi.  hi.  hi.'
+18:56:07 [INFO] faster_whisper: Processing audio with duration 00:00.600
+18:56:08 [INFO] faster_whisper: Processing audio with duration 00:00.600
+19:02:46 [INFO] main: BTD6 Voice Commander starting up...
+19:02:46 [INFO] orchestrator: Starting BTD6 Voice Commander...
+19:02:46 [INFO] voice_engine: Loading faster-whisper model 'base.en' (cpu / int8)...
+19:02:47 [INFO] voice_engine: Whisper model loaded.
+19:02:47 [INFO] voice_engine: VoiceEngine started.
+19:02:47 [INFO] orchestrator: Voice engine started. Listening for commands.
+19:02:47 [INFO] voice_engine: Microphone open. Listening...
+19:02:51 [INFO] faster_whisper: Processing audio with duration 00:01.300
+19:02:52 [INFO] voice_engine: Transcript: 'navigation mode.'
+19:02:52 [INFO] orchestrator: Transcript: 'navigation mode.'
+19:02:52 [INFO] state_machine: State: IDLE → MENU
+19:02:53 [INFO] screen_reader: scan_clickable_items: found 50 items
+19:02:53 [INFO] orchestrator: Menu mode: 50 items found: ['scanning screen...', 'scanning', 'screen...', "[ menu nav mode -— say ‘exit menu' to stop ]", '[', 'menu', 'nav', 'mode', '-—', 'say', '‘exit', "menu'", 'to', 'stop', ']', '——', 'dart, monkey,', 'dart,', 'monkey,', 'boomerang', '‘bomb,shooter', 'wack shooter', 'wack', 'shooter', '7', 're', 'e', 'ay', 'f', 'xx', "xp:159'92", 'tie', 'ice. monnkey,', 'ice.', 'monnkey,', 'glue.gunner', 'despcrado', 'aie', '=', 'en', '‘ah', 'a2', 'lfs', "4:2'048:3", 'ho', 'a', 'primary', 'military,', 'magic', 'support']
+19:02:57 [INFO] faster_whisper: Processing audio with duration 00:00.900
+19:02:58 [INFO] voice_engine: Transcript: 'back.'
+19:02:58 [INFO] orchestrator: Transcript: 'back.'
+19:02:59 [INFO] faster_whisper: Processing audio with duration 00:00.600
+19:03:05 [INFO] faster_whisper: Processing audio with duration 00:00.800
+19:03:06 [INFO] voice_engine: Transcript: 'play.'
+19:03:06 [INFO] orchestrator: Transcript: 'play.'
+19:03:06 [INFO] state_machine: State: MENU → GAME
+19:03:06 [INFO] orchestrator: Entered GAME mode
+19:03:10 [INFO] faster_whisper: Processing audio with duration 00:01.300
+19:03:11 [INFO] voice_engine: Transcript: 'navigation mode.'
+19:03:11 [INFO] orchestrator: Transcript: 'navigation mode.'
+19:03:11 [INFO] state_machine: State: GAME → MENU
+19:03:12 [INFO] screen_reader: scan_clickable_items: found 81 items
+19:03:12 [INFO] orchestrator: Menu mode: 81 items found: ['bloonstd6', '2) hd @', '2)', 'hd', '@', '~', 'ie', 'oy', 'y', 'eman9607', 'bed', '=', 'ae', 'ce', 'lr 4', 'lr', '4', 'aed', 'x', 'ko', 'dx', 'a', '©)', '@)', 'as', '“hy rigs', '“hy', 'rigs', 'ay', '2 ()¢', '2', '()¢', 'to', '5 al', '5', 'al', '= se', 'se', 'w*', 'tl', '‘', 'latin a', 'latin', 'ls', '>', 'est', 'cd,', 'ow"', 'rel', '29.', '6', 'sy', '4s', 'es a', 'es', 'pad', 'oly)', 'eo', 'ar)', 'vt ry', 'vt', 'ry', 'new', 'ke', 've', 'ore', 'is', '“a', ')', '<a)', 'playz,', 'monkeys', 'heroes', 'legends', 'ay/', 'gm ih', 'gm', 'ih', 'cial', 'o', 'knowledge;']
+19:03:17 [INFO] faster_whisper: Processing audio with duration 00:01.100
+19:03:18 [INFO] voice_engine: Transcript: 'menu mode.'
+19:03:18 [INFO] orchestrator: Transcript: 'menu mode.'
+19:03:22 [INFO] faster_whisper: Processing audio with duration 00:00.800
+19:03:23 [INFO] voice_engine: Transcript: 'play.'
+19:03:23 [INFO] orchestrator: Transcript: 'play.'
+19:03:23 [INFO] state_machine: State: MENU → GAME
+19:03:23 [INFO] orchestrator: Entered GAME mode
+19:03:29 [INFO] faster_whisper: Processing audio with duration 00:01.300
+19:03:29 [INFO] voice_engine: Transcript: 'navigation mode.'
+19:03:29 [INFO] orchestrator: Transcript: 'navigation mode.'
+19:03:29 [INFO] state_machine: State: GAME → MENU
+19:03:30 [INFO] screen_reader: scan_clickable_items: found 62 items
+19:03:30 [INFO] orchestrator: Menu mode: 62 items found: ['bloonstd6', 'frienps', 'part', '(parad', '2', 'wi', 'ist @', 'ist', '@', 'qa', 'sf', 'y new', 'y', 'new', 'a', '8', 'ee', 'ca', 'last/resort 7a', 'last/resort', '7a', 'ptet ee!', 'ptet', 'ee!', 'hy', '4 ba', '4', 'ba', 'be, *~', 'be,', '*~', 'es', 'or', 'ar', 'e', 'ruled', 'ea', 'an', 'a a', 'no). a8', 'no).', 'a8', ')', '&', '—', 'oy)', 'ss', 'er', 'se.', 's 2', 's', 'c', 'xd', 'a7', 'change hero', 'change', 'hero', 'becinner', 'inttermepiate', 'advanced', 'expert,', 'community']
+19:03:52 [INFO] faster_whisper: Processing audio with duration 00:01.200
+19:03:52 [INFO] voice_engine: Transcript: 'navigation mode.'
+19:03:52 [INFO] orchestrator: Transcript: 'navigation mode.'
+19:04:07 [INFO] faster_whisper: Processing audio with duration 00:00.600
+19:04:12 [INFO] faster_whisper: Processing audio with duration 00:00.600
+19:04:18 [INFO] voice_engine: Transcript: 'beep.'
+19:04:18 [INFO] orchestrator: Transcript: 'beep.'
+19:04:18 [WARNING] command_interpreter: No match for transcript: 'beep.'
+19:04:18 [INFO] orchestrator: Menu OCR click: 'beep.' → 'ee' at (791, 375)
+19:04:25 [INFO] faster_whisper: Processing audio with duration 00:00.600
+19:04:32 [INFO] faster_whisper: Processing audio with duration 00:00.600
+19:18:25 [INFO] main: BTD6 Voice Commander starting up...
+19:18:25 [INFO] orchestrator: Starting BTD6 Voice Commander...
+19:18:25 [INFO] voice_engine: Loading faster-whisper model 'base.en' (cpu / int8)...
+19:18:25 [INFO] voice_engine: Whisper model loaded.
+19:18:25 [INFO] voice_engine: VoiceEngine started.
+19:18:25 [INFO] orchestrator: Voice engine started. Listening for commands.
+19:18:26 [INFO] voice_engine: Microphone open. Listening...
+19:18:29 [INFO] faster_whisper: Processing audio with duration 00:01.300
+19:18:30 [INFO] voice_engine: Transcript: 'navigate menu'
+19:18:30 [INFO] orchestrator: Transcript: 'navigate menu'
+19:18:30 [INFO] state_machine: State: IDLE → MENU
+19:18:31 [INFO] screen_reader: scan_clickable_items: found 58 items
+19:18:31 [INFO] orchestrator: Menu mode: 58 items found: ['frienps', 'part', 'sunsetigulch', '(parad', '2', 'isd @', 'isd', '@', 'qa se', 'qa', 'se', 'y new', 'y', 'new', 'me', 'en', 'oc', 'last/resort 7a', 'last/resort', '7a', 'ptet ee’', 'ptet', 'ee’', 'castlejreevengce', 'iy', 'a', 'ae', '4 ba', '4', 'ba', 'be, in', 'be,', 'in', 'es', 'oa', 'e', 'ea', 'wd', 'pm', 'at', 'car', ')', '&®', '—', '=', 'oe', 'oy)', 'ca', 'qo', 'bce', 's', 'ney 22', 'ney', '22', 'becinnerr', 'advanced', 'expert,', 'community']
+19:18:34 [INFO] faster_whisper: Processing audio with duration 00:01.000
+19:18:35 [INFO] voice_engine: Transcript: 'back.'
+19:18:35 [INFO] orchestrator: Transcript: 'back.'
+19:18:37 [INFO] faster_whisper: Processing audio with duration 00:00.900
+19:18:38 [INFO] voice_engine: Transcript: 'play.'
+19:18:38 [INFO] orchestrator: Transcript: 'play.'
+19:18:38 [INFO] state_machine: State: MENU → GAME
+19:18:38 [INFO] orchestrator: Entered GAME mode
+19:18:43 [INFO] faster_whisper: Processing audio with duration 00:01.600
+19:18:44 [INFO] voice_engine: Transcript: 'navigate menu.'
+19:18:44 [INFO] orchestrator: Transcript: 'navigate menu.'
+19:18:44 [INFO] state_machine: State: GAME → MENU
+19:18:45 [INFO] screen_reader: scan_clickable_items: found 71 items
+19:18:45 [INFO] orchestrator: Menu mode: 71 items found: ['»e@@', 'bloonstd6', 'oy', 'oe', 'ae', 'ce', 'bh.', 'g2)', 'x', 'san', 'ae}', 'pee', '+s', 'ks', 're. ue', 're.', 'ue', '@)', 'as', '—', '\\', 'ox', '\\)', '= 6? wos', '=', '6?', 'wos', 'tl', '~*~', 'co ee ¢', 'co', 'ee', '¢', 'est', 'eld, od', 'eld,', 'od', '«4', '72', '0;', 'a)', 'sn', 'ae;', 'vss 4', 'vss', '4', '2 fg', '2', 'fg', 'ex', 'ons', 'lim', '“4', '(yal', 'net', 'new', 've', 'ore', 'wo', '“a', ')', '>', '<a)', 'monkeys', 'heroes', 'legends', 'gm ih', 'gm', 'ih', 'social', 'knowledge;']
+19:18:45 [INFO] faster_whisper: Processing audio with duration 00:00.800
+19:18:46 [INFO] voice_engine: Transcript: 'bye.'
+19:18:46 [INFO] orchestrator: Transcript: 'bye.'
+19:18:46 [WARNING] command_interpreter: No match for transcript: 'bye.'
+19:18:46 [INFO] orchestrator: Menu OCR click: 'bye.' → 're.' at (1407, 332)
+19:18:50 [INFO] faster_whisper: Processing audio with duration 00:00.600
+19:18:53 [INFO] voice_engine: Transcript: 'good, good.  good.  good, good.'
+19:18:53 [INFO] orchestrator: Transcript: 'good, good.  good.  good, good.'
+19:18:53 [INFO] orchestrator: Menu OCR click: 'good, good.  good.  good, good.' → 'od' at (1222, 464)
+19:18:57 [INFO] faster_whisper: Processing audio with duration 00:00.600
+19:19:02 [INFO] voice_engine: Transcript: '.  .  .  .  .  .  .  .  .'
+19:19:02 [INFO] orchestrator: Transcript: '.  .  .  .  .  .  .  .  .'
+19:19:02 [WARNING] command_interpreter: No match for transcript: '.  .  .  .  .  .  .  .  .'
+19:19:07 [INFO] faster_whisper: Processing audio with duration 00:01.300
+19:19:07 [INFO] voice_engine: Transcript: 'navigate menu'
+19:19:07 [INFO] orchestrator: Transcript: 'navigate menu'
+19:19:10 [INFO] faster_whisper: Processing audio with duration 00:01.400
+19:19:11 [INFO] voice_engine: Transcript: 'castle revenge.'
+19:19:11 [INFO] orchestrator: Transcript: 'castle revenge.'
+19:19:16 [INFO] faster_whisper: Processing audio with duration 00:01.400
+19:19:17 [INFO] voice_engine: Transcript: 'navigate menu.'
+19:19:17 [INFO] orchestrator: Transcript: 'navigate menu.'
+19:19:19 [INFO] faster_whisper: Processing audio with duration 00:01.400
+19:19:19 [INFO] voice_engine: Transcript: 'last resort.'
+19:19:19 [INFO] orchestrator: Transcript: 'last resort.'
+19:19:20 [INFO] orchestrator: Menu OCR click: 'last resort.' → 'as' at (488, 348)
+19:19:27 [INFO] faster_whisper: Processing audio with duration 00:01.400
+19:19:27 [INFO] voice_engine: Transcript: 'navigate menu'
+19:19:27 [INFO] orchestrator: Transcript: 'navigate menu'
+19:19:28 [INFO] faster_whisper: Processing audio with duration 00:00.900
+19:19:28 [INFO] voice_engine: Transcript: 'bye.'
+19:19:28 [INFO] orchestrator: Transcript: 'bye.'
+19:19:28 [WARNING] command_interpreter: No match for transcript: 'bye.'
+19:19:29 [INFO] orchestrator: Menu OCR click: 'bye.' → 're.' at (1407, 332)
+19:19:30 [INFO] faster_whisper: Processing audio with duration 00:00.600
+19:19:35 [INFO] faster_whisper: Processing audio with duration 00:01.200
+19:19:36 [INFO] voice_engine: Transcript: 'navigate menu'
+19:19:36 [INFO] orchestrator: Transcript: 'navigate menu'
+19:19:37 [INFO] faster_whisper: Processing audio with duration 00:01.300
+19:19:38 [INFO] voice_engine: Transcript: 'rescan.'
+19:19:38 [INFO] orchestrator: Transcript: 'rescan.'
+19:19:39 [INFO] screen_reader: scan_clickable_items: found 72 items
+19:19:39 [INFO] orchestrator: Rescan: 72 items — ['bloonstd6', 'frienps', 'part', 'fh arad', 'fh', 'arad', 'sunset;', '[k¢', 're', 'we ne ets. hk', 'we', 'ne', 'ets.', 'hk', '2', 'sof @', 'sof', '@', 'a se', 'a', 'se', '=', '® 2', '®', '» ne', '»', '8', 'as', 'en', 'castlejrevengce', 'last/resort rem', 'last/resort', 'rem', 'portal', '4% ba', '4%', 'ba', 'es', 'iy', '4 (3', '4', '(3', 'ns rs', 'ns', 'rs', '4p', 'ee', '‘ea, |', '‘ea,', '|', 'pt', 'pm', 'et', 'wn ®) as', 'wn', '®)', '>=', ')', '—', 'oe', '(one,', 'o', 's 2', 's', 'cx', 'change hero', 'change', 'hero', 'becinner', 'advanced', 'expert,', 'community']
+19:19:42 [INFO] faster_whisper: Processing audio with duration 00:01.400
+19:19:43 [INFO] voice_engine: Transcript: 'navigate menu.'
+19:19:43 [INFO] orchestrator: Transcript: 'navigate menu.'
+19:19:43 [INFO] orchestrator: Menu OCR click: 'navigate menu.' → 'en' at (1165, 354)
+19:19:44 [INFO] faster_whisper: Processing audio with duration 00:01.300
+19:19:45 [INFO] voice_engine: Transcript: 'last resort.'
+19:19:45 [INFO] orchestrator: Transcript: 'last resort.'
+19:19:45 [INFO] orchestrator: Menu OCR click: 'last resort.' → 'last/resort' at (694, 391)
+19:19:48 [INFO] faster_whisper: Processing audio with duration 00:01.200
+19:19:49 [INFO] voice_engine: Transcript: 'rescan'
+19:19:49 [INFO] orchestrator: Transcript: 'rescan'
+19:19:50 [INFO] screen_reader: scan_clickable_items: found 34 items
+19:19:50 [INFO] orchestrator: Rescan: 34 items — ['e@e0@', 'bloonstd6', '|', 'easy,', 'on easy mo', 'on', 'easy', 'mo', 'an |', 'an', 'd you have 200', 'd', 'you', 'have', '200', 'lives', 'far', '3', 'it track', 'it', 'track', '—', '-', '_', '=', '>', 'nae', '(', 'deflation', 'primary-only,', 'fa', 'standard', 'sandbox', 'ch']
+19:19:52 [INFO] faster_whisper: Processing audio with duration 00:00.900
+19:19:52 [INFO] voice_engine: Transcript: 'standard.'
+19:19:52 [INFO] orchestrator: Transcript: 'standard.'
+19:19:52 [INFO] orchestrator: Menu OCR click: 'standard.' → 'standard' at (755, 521)
+19:19:55 [INFO] faster_whisper: Processing audio with duration 00:01.100
+19:19:56 [INFO] voice_engine: Transcript: 'game mode.'
+19:19:56 [INFO] orchestrator: Transcript: 'game mode.'
+19:19:56 [INFO] state_machine: State: MENU → GAME
+19:19:56 [INFO] orchestrator: Entered GAME mode
+19:19:58 [INFO] faster_whisper: Processing audio with duration 00:01.000
+19:19:59 [INFO] voice_engine: Transcript: 'hero.'
+19:19:59 [INFO] orchestrator: Transcript: 'hero.'
+19:19:59 [INFO] state_machine: State: GAME → PLACING
+19:20:01 [INFO] faster_whisper: Processing audio with duration 00:01.000
+19:20:01 [INFO] voice_engine: Transcript: 'down.'
+19:20:01 [INFO] orchestrator: Transcript: 'down.'
+19:20:03 [INFO] faster_whisper: Processing audio with duration 00:00.900
+19:20:03 [INFO] voice_engine: Transcript: 'down.'
+19:20:03 [INFO] orchestrator: Transcript: 'down.'
+19:20:06 [INFO] faster_whisper: Processing audio with duration 00:02.200
+19:20:06 [INFO] voice_engine: Transcript: 'right, right, right.'
+19:20:06 [INFO] orchestrator: Transcript: 'right, right, right.'
+19:20:09 [INFO] faster_whisper: Processing audio with duration 00:00.900
+19:20:10 [INFO] voice_engine: Transcript: 'right.'
+19:20:10 [INFO] orchestrator: Transcript: 'right.'
+19:20:11 [INFO] faster_whisper: Processing audio with duration 00:00.900
+19:20:12 [INFO] voice_engine: Transcript: 'right.'
+19:20:12 [INFO] orchestrator: Transcript: 'right.'
+19:20:13 [INFO] faster_whisper: Processing audio with duration 00:00.900
+19:20:14 [INFO] voice_engine: Transcript: 'down.'
+19:20:14 [INFO] orchestrator: Transcript: 'down.'
+19:20:15 [INFO] faster_whisper: Processing audio with duration 00:00.900
+19:20:15 [INFO] voice_engine: Transcript: 'place.'
+19:20:15 [INFO] orchestrator: Transcript: 'place.'
+19:20:16 [INFO] tower_memory: Recorded hero #1 at (410, 517)
+19:20:16 [INFO] state_machine: State: PLACING → SELECTED
+19:20:18 [INFO] faster_whisper: Processing audio with duration 00:02.200
+19:20:19 [INFO] voice_engine: Transcript: 'are you kidding me?  nothing gets past my boat.'
+19:20:19 [INFO] orchestrator: Transcript: 'are you kidding me?  nothing gets past my boat.'
+19:20:20 [INFO] faster_whisper: Processing audio with duration 00:01.100
+19:20:20 [INFO] voice_engine: Transcript: 'start round.'
+19:20:20 [INFO] orchestrator: Transcript: 'start round.'
+19:20:25 [INFO] faster_whisper: Processing audio with duration 00:00.900
+19:20:25 [INFO] voice_engine: Transcript: 'start.'
+19:20:25 [INFO] orchestrator: Transcript: 'start.'
+19:20:32 [INFO] faster_whisper: Processing audio with duration 00:01.100
+19:20:32 [INFO] voice_engine: Transcript: 'start monkey.'
+19:20:32 [INFO] orchestrator: Transcript: 'start monkey.'
+19:20:37 [INFO] faster_whisper: Processing audio with duration 00:01.100
+19:20:38 [INFO] voice_engine: Transcript: 'ice monkey.'
+19:20:38 [INFO] orchestrator: Transcript: 'ice monkey.'
+19:20:44 [INFO] faster_whisper: Processing audio with duration 00:01.000
+19:20:46 [INFO] voice_engine: Transcript: 'dartmucky.'
+19:20:46 [INFO] orchestrator: Transcript: 'dartmucky.'

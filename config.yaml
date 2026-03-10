@@ -1,0 +1,135 @@
+# BTD6 Voice Commander Configuration
+
+# --- Voice Engine (VAD + Whisper) ---
+voice:
+  model: "base.en"               # faster-whisper model name
+  device: "cpu"
+  compute_type: "int8"           # int8 quantization for fastest CPU inference
+  sample_rate: 16000
+  block_duration: 0.1            # seconds per audio block (100ms)
+  speech_threshold: 0.015        # RMS energy threshold to detect speech start
+  silence_duration: 0.6          # seconds of silence to end speech segment
+  min_speech_duration: 0.2       # ignore audio shorter than this (noise filter)
+  max_speech_duration: 5.0       # safety cap: force transcribe after this duration
+  beam_size: 1                   # beam_size=1 for fastest inference (short commands)
+  language: "en"
+  wake_word: ""                  # optional wake word, e.g. "hey bloons". Leave empty to disable.
+
+# --- Command Interpreter ---
+interpreter:
+  fuzzy_threshold: 0.65          # minimum SequenceMatcher ratio for fuzzy match
+  log_unmatched: true            # log transcripts that don't match any command
+
+# --- Cursor Navigation Step Sizes (pixels) ---
+navigation:
+  step_normal: 30
+  step_far: 120
+  step_slight: 10                # used for "slight"/"little"/"tiny"/"nudge"
+
+# --- BTD6 Hotkeys (Click & Drop mode) ---
+hotkeys:
+  # Primary row
+  dart_monkey: "q"
+  boomerang_monkey: "w"
+  bomb_shooter: "e"
+  tack_shooter: "r"
+  ice_monkey: "t"
+  glue_gunner: "y"
+  # Military row
+  sniper_monkey: "z"
+  monkey_sub: "x"
+  monkey_buccaneer: "c"
+  monkey_ace: "v"
+  heli_pilot: "b"
+  mortar_monkey: "n"
+  # Magic row
+  ninja_monkey: "a"
+  alchemist: "s"
+  super_monkey: "d"
+  druid: "f"
+  wizard_monkey: "g"
+  # Support row
+  banana_farm: "h"
+  spike_factory: "j"
+  monkey_village: "k"
+  engineer_monkey: "l"
+  # Hero
+  hero: "u"
+  # Actions
+  start_round: "space"
+  sell: "backspace"
+  cancel: "escape"
+  targeting: "tab"
+  upgrade_top: ","
+  upgrade_mid: "."
+  upgrade_bot: "/"
+  ability_1: "1"
+  ability_2: "2"
+
+# --- Window Detection ---
+window:
+  title: "BloonsTD6"
+  auto_detect: true
+  # Manual override (used if auto_detect fails):
+  manual_x: 0
+  manual_y: 0
+  manual_w: 1280
+  manual_h: 720
+
+# --- Overlay HUD ---
+overlay:
+  font_family: "Helvetica"
+  font_size: 16
+  font_weight: "bold"
+  alpha: 0.85
+  width: 400
+  height: 40
+  offset_y: 20                   # pixels below BTD6 title bar
+  offset_x: 10                   # pixels from the right edge of BTD6 window
+  reposition_interval_ms: 500
+  colors:
+    recognized: "#FFFFFF"        # white  — recognized command
+    navigation: "#ADD8E6"        # light blue — navigation
+    placed: "#00CC44"            # green  — tower placed
+    sold: "#FFD700"              # yellow — tower sold
+    error: "#FF4444"             # red    — no match / error
+    state: "#AAAAAA"             # gray   — state change
+    confirm: "#FFD700"           # yellow — waiting for confirmation
+  durations:
+    recognized: 2000
+    navigation: 1500
+    placed: 2500
+    sold: 2500
+    error: 3000
+    state: 2000
+    confirm: 5000
+
+# --- Screen Reader (OCR) ---
+screen_reader:
+  upscale_factor: 2
+  ocr_confidence_threshold: 0.7
+  ocr_search_fuzzy_cutoff: 0.55  # minimum fuzzy ratio for find_text_position()
+  lang: "eng"
+
+# --- Menu Navigator ---
+# Difficulty and gamemode buttons are located automatically via OCR —
+# no hardcoded coordinates needed. Only page-nav arrows (no readable text)
+# and the map grid region hint require manual values below.
+menu:
+  # Map grid scan region (window-relative, used as OCR scan hint).
+  # Set w/h to 0 to scan the full window.
+  map_grid:
+    x: 0
+    y: 0
+    w: 0
+    h: 0
+    cols: 3   # maps per row on a single page
+    rows: 3   # rows per page
+  # Page navigation arrow buttons (no text to OCR — coords are screen-absolute).
+  # Tune these to match your BTD6 window position/size.
+  page_left:  { x: 80,  y: 450 }
+  page_right: { x: 1200, y: 450 }
+
+# --- Confirmation Timeout ---
+confirmation:
+  timeout_seconds: 5.0
